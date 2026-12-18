@@ -6,7 +6,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index"
+    "start": "node index",
+    "lint": "npx eslint",
+    "lint:fix": "npx eslint --fix"
   },
   "repository": {
     "type": "git",
@@ -23,5 +25,11 @@
   "homepage": "https://github.com/buckyhelmsmash/koda-b11-node2#readme",
   "dependencies": {
     "moment": "^2.31.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
   }
 }
